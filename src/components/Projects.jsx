@@ -5,16 +5,16 @@ import { motion } from 'framer-motion';
 const projects = [
   {
     id: 1,
-    title: "Crypto Screener Application",
-    description: "A powerful tool for tracking and analyzing cryptocurrency trends in real-time.",
-    image: "/assets/project1.png",
+    title: "UX/UI Design Portfolio",
+    description: "A collection of mobile and web design projects focused on user flow, intuitive interfaces, and high-fidelity prototyping in Figma.",
+    image: "/assets/uxui-design.png",
     link: "#"
   },
   {
     id: 2,
-    title: "Stock Market Dashboard",
-    description: "An interactive dashboard to monitor stock prices and market trends efficiently.",
-    image: "/assets/project1.png",
+    title: "Creative Poster Collection",
+    description: "High-impact poster designs for events, branding, and conceptual art, blending bold typography with modern graphic elements.",
+    image: "/assets/poster-design.png",
     link: "#"
   }
 ];

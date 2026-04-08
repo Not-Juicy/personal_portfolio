@@ -1,8 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { IoLogoLinkedin, IoLogoTwitter } from "react-icons/io5";
-import { BiLogoGmail } from "react-icons/bi";
 import { BsGithub } from "react-icons/bs";
+import { FaTelegram } from "react-icons/fa";
 import { TypeAnimation } from "react-type-animation";
 
 export default function Home() {
@@ -33,12 +32,12 @@ export default function Home() {
             <motion.h2 variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}>
               Hello, <TypeAnimation
                 sequence={[
-                  'I am Sathish Kumar',
+                  'I am Houn Punreay',
                   1000,
-                  // 'I am a Web Developer',
-                  // 1000,
-                  // 'I am a UI/UX Designer',
-                  // 1000,
+                  'I am a UX/UI Designer',
+                  1000,
+                  'I am a Web Designer',
+                  1000,
                 ]}
                 speed={10}
                 style={{ fontWeight:600 }}
@@ -46,16 +45,16 @@ export default function Home() {
               />
             </motion.h2>
             <motion.h2 variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}>
-              <span className="font-extrabold">Fullstack</span>{" "}
+              <span className="font-extrabold">UX/UI</span>{" "}
               <span
                 className="text-white font-extrabold"
                 style={{ WebkitTextStroke: "1px black" }}
               >
-                Developer
+                Designer
               </span>
             </motion.h2>
             <motion.h2 variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}>
-              Based In <span className="font-extrabold">India.</span>
+              Based In <span className="font-extrabold">Cambodia.</span>
             </motion.h2>
           </motion.div>
 
@@ -65,7 +64,7 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 1 }}
           >
-            Passionate about technology, I specialize in Web Development and Web Designing. I’m focused on building innovative solutions and continuously expanding my skills. My goal is to grow as a developer and contribute to impactful projects in the tech industry.
+            I am a passionate UX/UI Designer specialized in creating intuitive digital experiences, modern web designs, and creative poster designs. My goal is to blend aesthetics with functionality to deliver impactful visual solutions.
           </motion.p>
 
           <motion.div
@@ -74,10 +73,15 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.8, duration: 1 }}
           >
-            {[BiLogoGmail, IoLogoLinkedin, IoLogoTwitter, BsGithub].map((Icon, index) => (
+            {[
+              { Icon: BsGithub, link: "https://github.com/Not-Juicy" },
+              { Icon: FaTelegram, link: "https://t.me/HOUNPUNREAY" }
+            ].map(({ Icon, link }, index) => (
               <motion.a
                 key={index}
-                href="#"
+                href={link}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="bg-white p-2 lg:p-3 rounded border-2 border-black"
                 whileHover={{ scale: 1.1, backgroundColor: "#000", color: "#fff" }}
                 whileTap={{ scale: 0.9 }}

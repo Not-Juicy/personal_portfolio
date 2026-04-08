@@ -1,42 +1,41 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { FaJs, FaReact, FaNodeJs, FaPython, FaDatabase,FaJava } from "react-icons/fa";
-import { BiLogoPostgresql } from "react-icons/bi";
-import { RiNextjsFill,RiTailwindCssFill } from "react-icons/ri";
 import { CgFigma } from "react-icons/cg";
+import { SiAdobexd, SiAdobephotoshop, SiAdobeillustrator, SiSketch, SiCanva, SiWordpress } from "react-icons/si";
+import { MdOutlineWeb, MdSearch, MdOutlinePalette } from "react-icons/md";
 
 export default function Skills() {
   const [skills] = useState([
-    { id: 1, name: "JavaScript", icon: <FaJs size={50} /> },
-    { id: 2, name: "React", icon: <FaReact size={50} /> },
-    { id: 3, name: "Node.js", icon: <FaNodeJs size={50} /> },
-    { id: 4, name: "Python", icon: <FaPython size={50} /> },
-    { id: 5, name: "MongoDB", icon: <FaDatabase size={50} /> },
-    { id: 6, name: "Java", icon: <FaJava size={50} /> },
-    { id: 7, name: "Postgresql", icon: <BiLogoPostgresql size={50} /> },
-    { id: 8, name: "Next.js", icon: <RiNextjsFill size={50} /> },
-    { id: 9, name: "Tailwind", icon: <RiTailwindCssFill size={50} /> },
-    { id: 10, name: "Figma", icon: <CgFigma size={50} /> },
+    { id: 1, name: "Figma", icon: <CgFigma size={50} /> },
+    { id: 2, name: "Adobe XD", icon: <SiAdobexd size={50} /> },
+    { id: 3, name: "Photoshop", icon: <SiAdobephotoshop size={50} /> },
+    { id: 4, name: "Illustrator", icon: <SiAdobeillustrator size={50} /> },
+    { id: 5, name: "Sketch", icon: <SiSketch size={50} /> },
+    { id: 6, name: "Canva", icon: <SiCanva size={50} /> },
+    { id: 7, name: "WordPress", icon: <SiWordpress size={50} /> },
+    { id: 8, name: "Web Design", icon: <MdOutlineWeb size={50} /> },
+    { id: 9, name: "UX Research", icon: <MdSearch size={50} /> },
+    { id: 10, name: "Poster Design", icon: <MdOutlinePalette size={50} /> },
   ]);
 
   const [experiences] = useState([
     {
       id: 1,
-      company: "Google",
-      role: "Lead Software Engineer",
-      period: "Nov 2019 - Present",
+      company: "SETEC Institute",
+      role: "Design Student / UI Designer",
+      period: "2024 - Present",
       description:
-        "Developed innovative solutions for Google's core search algorithms, optimizing search accuracy and user experience. Developed innovative solutions for Google's core search algorithms, optimizing search accuracy and user experience. Developed innovative solutions for Google's core search algorithms, optimizing search accuracy and user experience. Developed innovative solutions for Google's core search algorithms, optimizing search accuracy and user experience.",
-      logo: "/assets/google.svg",
+        "Worked on various design projects including UI/UX design, poster creation, and web design. Developed creative layouts and visual assets for academic and practical projects, focusing on typography and user experience.",
+      logo: "/assets/houn-logo.png",
     },
     {
       id: 2,
-      company: "Youtube",
-      role: "Software Engineer",
-      period: "Jan 2017 - Oct 2019",
+      company: "Spring Academy",
+      role: "Marketing & Sales Intern",
+      period: "2023 - 2024",
       description:
-        "At Youtube, I served as a  Software Engineer, focusing on the design and implementation of backend systems for the social media giant's dynamic platform. Working on projects that involved large-scale data processing and user engagement features, I leveraged my expertise to ensure seamless functionality and scalability.",
-      logo: "/assets/youtube.svg",
+        "Completed a professional internship focused on marketing and sales strategies. Created promotional design materials, including social media assets and marketing brochures, to help drive brand awareness and engagement.",
+      logo: "/assets/houn-logo.png",
     },
   ]);
 
